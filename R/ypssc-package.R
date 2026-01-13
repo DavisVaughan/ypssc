@@ -116,3 +116,5 @@ packageName = "ypssc"
 ## usethis namespace: start
 ## usethis namespace: end
 NULL
+
+utils::globalVariables("id")
